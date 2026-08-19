@@ -36,7 +36,7 @@ repos:
         files: .?[jJ]ustfile|.just$
 
   - repo: https://github.com/ahmadiehsan/fixmate
-    rev: 2.1.0
+    rev: 2.2.0
     hooks:
       - id: dir_checker
       - id: just_indexer
