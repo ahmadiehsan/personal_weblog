@@ -73,9 +73,9 @@ details = """
 [params.summary]
 enable = true
 text = """
-- **Over 10 years of experience** in the analysis, design, and implementation of software using **Domain-driven design**.
+- **Over 11 years of experience** in the analysis, design, and implementation of software using **Domain-driven design**.
 - Proficient in building **large-scale microservices** with **Python** and **Go**, focusing on REST/gRPC APIs.
-- Serving as a **technical lead** within Agile (SCRUM) teams, ensuring timely project delivery.
+- Serving as a **senior developer** within Agile (SCRUM) teams, ensuring timely project delivery.
 - Expertise in Object-Oriented design, SOLID principles, GRASP, and GoF design patterns.
 - Passionate about **AI** concepts, with a growing interest in **Natural Language Processing (NLP)**.
 """
@@ -84,8 +84,8 @@ text = """
 enable = true
 
 [[params.experience.list]]
-title = "Software Architect & Python Developer"
-dates = "Feb 2022 - Present (3 yrs 8mos)"
+title = "Senior Python Developer"
+dates = "Feb 2022 - Present (4 yrs 11 mos)"
 company = "WestLink | USA (Remote)"
 details = ""
 [[params.experience.list.items]]
@@ -100,12 +100,10 @@ details = "Solved technical challenges and participated in all project phases."
 details = "Trained advanced **AI** and **NLP models** to enhance candidate-job matching, optimize job recommendations, and automate recruitment workflows."
 
 [[params.experience.list]]
-title = "Technical Lead & Python Developer"
-dates = "Dec 2019 - Feb 2022 (2 yrs 2 mos)"
+title = "Python Developer"
+dates = "Dec 2019 - Feb 2022 (2 yrs 3 mos)"
 company = "Mehr-e Pars ICT"
 details = ""
-[[params.experience.list.items]]
-details = "Led a team of 12 senior and mid-level developers as the **technical lead**."
 [[params.experience.list.items]]
 details = "Designed and developed DarsUp, an e-learning platform using **microservices** on the **Open edX** platform."
 [[params.experience.list.items]]
@@ -116,12 +114,10 @@ details = "Introduced **Domain-Driven Design (DDD)** principles and conducted co
 details = "Mentored 9 junior Python developers, promoting growth and independence."
 [[params.experience.list.items]]
 details = "Held a **board membership** and an **8% ownership** stake in the company."
-[[params.experience.list.items]]
-details = "Led the development of a national warehouse management system."
 
 [[params.experience.list]]
-title = "Python Developer"
-dates = "Jun 2016 - Dec 2019 (3 yrs 6 mos)"
+title = "Full Stack Web Developer (Django & React.js)"
+dates = "Jul 2015 - Dec 2019 (4 yrs 6 mos)"
 company = "Mehr-e Pars ICT"
 details = ""
 [[params.experience.list.items]]
@@ -132,12 +128,6 @@ details = "Implemented development automation using **Docker**, **GitLab CI/CD**
 details = "Identified and resolved **performance bottlenecks** in company projects for **large-scale optimization**."
 [[params.experience.list.items]]
 details = "Contributed to the design and development of projects using **Python**, **React.js**, HTML5, CSS3, Ajax, and JSON, enhancing overall success."
-
-[[params.experience.list]]
-title = "Full Stack Web Developer (Django & React.js)"
-dates = "Jul 2015 - Jun 2016 (1 yr)"
-company = "Freelance"
-details = ""
 
 [params.information]
 enable = true
